@@ -52,7 +52,7 @@ g++ .\bolaoversao3\bolaocopa3.cpp -o .\bolaoversao3\output\bolaocopa3.exe
 .\bolaoversao3\output\bolaocopa3.exe
 ```
 
-## Autores
+## Autoria
 
-- Letícia Alves
-- Rafael Nóbrega
+- **Atividades (individual):** Letícia Alves
+- **Bolão Copa 2026 (grupo):** Letícia Alves e Rafael Nóbrega
