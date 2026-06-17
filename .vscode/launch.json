@@ -8,8 +8,13 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
+<<<<<<< HEAD
       "cwd": "c:/fullstack/iteam-noite/modulo-8",
       "program": "c:/fullstack/iteam-noite/modulo-8/build/Debug/outDebug",
+=======
+      "cwd": "c:/fullstack/iteam-noite/NOVO/leticia-modulo-c/CPPFullStack-Rafael_Leticia/atividades",
+      "program": "c:/fullstack/iteam-noite/NOVO/leticia-modulo-c/CPPFullStack-Rafael_Leticia/atividades/build/Debug/outDebug",
+>>>>>>> master
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
