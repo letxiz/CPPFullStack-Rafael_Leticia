@@ -1,4 +1,5 @@
 #include <iostream>
+#include <windows.h>
 #include <string>
 #include <locale>
 #include <vector>
@@ -134,3 +135,4 @@ int main()
 
     return 0;
 }
+

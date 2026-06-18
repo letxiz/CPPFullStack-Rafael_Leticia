@@ -6,6 +6,7 @@
 */
 
 #include <iostream>
+#include <windows.h>
 #include <string>
 #include <iomanip>
 #include <locale.h>
@@ -70,3 +71,4 @@ int main() {
 
     return 0;
 }
+

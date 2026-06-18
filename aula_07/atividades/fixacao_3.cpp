@@ -5,6 +5,7 @@
  Encapsulamento
 */
 #include <iostream>
+#include <windows.h>
 #include <string>
 #include <locale.h>
 
@@ -70,3 +71,4 @@ int main() {
 
     return 0;
 }
+

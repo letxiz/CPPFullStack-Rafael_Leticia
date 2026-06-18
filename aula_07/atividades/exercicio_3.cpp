@@ -5,6 +5,7 @@
  Encapsulamento
 */
 #include <iostream>
+#include <windows.h>
 #include <vector>
 #include <string>
 #include <locale.h>
@@ -124,3 +125,4 @@ int main() {
 
     return 0;
 }
+
