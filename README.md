@@ -9,17 +9,29 @@ O projeto reúne exercícios de lógica, vetores, validação, classes, objetos 
 - `atividades/`: exercícios iniciais.
 - `aula_06/atividades/`: exercícios da aula 06.
 - `aula_07/atividades/`: exercícios de encapsulamento.
+- `aula08/atividades/`: exercícios de herança e sobrescrita.
 - `bolaoversao1/`, `bolaoversao2/` e `bolaoversao3/`: versões do projeto Bolão Copa 2026.
 
 ## Aula 07
 
 Arquivos principais em `aula_07/atividades/`:
 
-- `fixaxao_1.cpp`: aluno e validação de nota.
-- `fixaxao_2.cpp`: produto e validação de preço.
-- `fixaxao_3.cpp`: carro, aceleração e frenagem.
+- `fixacao_1.cpp`: aluno e validação de nota.
+- `fixacao_2.cpp`: produto e validação de preço.
+- `fixacao_3.cpp`: carro, aceleração e frenagem.
 - `exercicio_1.cpp`: restaurante, cardápio e clientes.
+- `exercicio_2.cpp`: cadastro e operações com dados.
 - `exercicio_3.cpp`: escola e cadastro de alunos.
+
+## Aula 08
+
+Arquivos principais em `aula08/atividades/`:
+
+- `fixacao_1.cpp`: introdução à herança.
+- `fixacao_2.cpp`: prática de herança e atributos.
+- `fixacao_3.cpp`: comportamento de classes derivadas.
+- `sobrescrita_1.cpp`: sobrescrita de métodos.
+- `sobreescrita_2.cpp`: sobrescrita com cenário aplicado.
 
 ## Bolão Copa 2026
 
