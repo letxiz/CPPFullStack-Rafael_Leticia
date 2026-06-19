@@ -1,70 +1,65 @@
-# Projetos em C++
+# Repositório de Estudos em C++
 
-Repositório com atividades em C++ do curso de Desenvolvimento Full Stack, ministrado pela professora [Erika Dilliany](https://www.linkedin.com/in/erikadilly/).
+Coleção de exercícios e projetos desenvolvidos no módulo de C++ do curso de Desenvolvimento Full Stack no ITEAM, ministrado pela professora [Erika Dilliany](https://www.linkedin.com/in/erikadilly/).
 
-O projeto reúne exercícios de lógica, vetores, validação, classes, objetos e encapsulamento.
+O conteúdo evolui de lógica e estruturas básicas até orientação a objetos, encapsulamento, herança e sobrescrita.
 
-## Conteúdo
+## Destaques
 
-- `atividades/`: exercícios iniciais.
-- `aula_06/atividades/`: exercícios da aula 06.
-- `aula_07/atividades/`: exercícios de encapsulamento.
-- `aula08/atividades/`: exercícios de herança e sobrescrita.
-- `bolaoversao1/`, `bolaoversao2/` e `bolaoversao3/`: versões do projeto Bolão Copa 2026.
+- Exercícios progressivos por aula e tema.
+- Práticas com classes, validações e modelagem de objetos.
+- Projeto aplicado em múltiplas versões: Bolão Copa 2026.
 
-## Aula 07
+## Estrutura do repositório
 
-Arquivos principais em `aula_07/atividades/`:
+- `atividades/`: exercícios iniciais de base.
+- `aula_06/atividades/`: sequência de exercícios da aula 06.
+- `aula_07/atividades/`: foco em encapsulamento e manipulação de dados.
+- `aula08/atividades/`: foco em herança e sobrescrita.
+- `bolaoversao1/`, `bolaoversao2/`, `bolaoversao3/`: evolução do projeto Bolão.
+- `CPPFullStack-Rafael_Leticia/`: pasta compartilhada com versões do projeto em dupla.
+- `desafio.cpp`: desafio geral em C++.
+- `arvore.cpp`: atividade de árvore/estrutura textual.
+- `forma_geometrica.cpp`: exercício com modelagem de formas geométricas.
 
-- `fixacao_1.cpp`: aluno e validação de nota.
-- `fixacao_2.cpp`: produto e validação de preço.
-- `fixacao_3.cpp`: carro, aceleração e frenagem.
-- `exercicio_1.cpp`: restaurante, cardápio e clientes.
-- `exercicio_2.cpp`: cadastro e operações com dados.
-- `exercicio_3.cpp`: escola e cadastro de alunos.
+## Projeto Bolão Copa 2026
 
-## Aula 08
+Projeto prático com cadastro de resultados, palpites e ranking de pontuação.
 
-Arquivos principais em `aula08/atividades/`:
+- Versão 1: estrutura inicial.
+- Versão 2: melhorias com vetores e validações.
+- Versão 3: menu interativo, múltiplos jogos/apostadores, ponteiros e alocação dinâmica.
 
-- `fixacao_1.cpp`: introdução à herança.
-- `fixacao_2.cpp`: prática de herança e atributos.
-- `fixacao_3.cpp`: comportamento de classes derivadas.
-- `sobrescrita_1.cpp`: sobrescrita de métodos.
-- `sobreescrita_2.cpp`: sobrescrita com cenário aplicado.
-
-## Bolão Copa 2026
-
-O projeto simula um bolão com cadastro de resultados, palpites, cálculo de pontuação e ranking.
-
-- **Versão 1:** primeira versão.
-- **Versão 2:** versão com vetores e validações.
-- **Versão 3:** versão com menu, 4 jogos, 3 apostadores, ponteiros, alocação dinâmica e ranking.
-
-Pontuação:
+Critérios de pontuação:
 
 - 10 pontos: placar exato.
 - 5 pontos: vencedor correto.
 - 3 pontos: empate correto.
-- 0 pontos: resultado incorreto.
+- 0 pontos: palpite incorreto.
 
 ## Como executar
 
-Exemplo da Aula 07:
+Exemplo genérico (PowerShell):
 
 ```powershell
-g++ .\aula_07\atividades\exercicio_3.cpp -o .\aula_07\output\exercicio_3.exe
-.\aula_07\output\exercicio_3.exe
+g++ .\caminho\arquivo.cpp -o .\output\programa.exe
+.\output\programa.exe
 ```
 
-Exemplo do Bolão versão 3:
+Exemplo real com o desafio:
 
 ```powershell
-g++ .\bolaoversao3\bolaocopa3.cpp -o .\bolaoversao3\output\bolaocopa3.exe
-.\bolaoversao3\output\bolaocopa3.exe
+g++ .\desafio.cpp -o .\output\desafio.exe
+.\output\desafio.exe
 ```
+
+## Tecnologias
+
+- C++
+- g++ (GNU Compiler Collection)
+- PowerShell (execução local)
 
 ## Autoria
 
-- **Atividades (individual):** Letícia Alves
-- **Bolão Copa 2026 (grupo):** Letícia Alves e Rafael Nóbrega
+- Letícia Alves
+- Projeto Bolão (em dupla): Letícia Alves e Rafael Nóbrega
